@@ -10,4 +10,5 @@ Approach:
 - **Maintainable** - Every new feature and every line of code is a burden to maintain. The largest maintenance burden is the need to communicate changes to the users, and to handle the confusion that arises amongst our users when things change.
 
 Questions:
-- Should transfer the project to a Github organisation?
+- Should transfer the project to a Github organisation? But this risks adding confusion because links will break, people will see different URLS, etc.
+- Should we attempt to delimit the scope of the project?
